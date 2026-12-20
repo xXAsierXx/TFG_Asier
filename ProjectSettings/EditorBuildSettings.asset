@@ -26,6 +26,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/MyAssets/SCENES/PLAY SCENES V2/Village Map.unity
     guid: c936ff1d05c01654baad76d0197cbcb7
+  - enabled: 1
+    path: Assets/MyAssets/SCENES/PLAY SCENES V2/Supermarket Map.unity
+    guid: 54d5d6bb0c3601c44b949488176fd69d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
